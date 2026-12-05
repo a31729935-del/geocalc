@@ -1,0 +1,150 @@
+{
+ "classes": {
+  "11": {
+   "en": "Class 11",
+   "bn": "একাদশ শ্রেণি",
+   "hi": "कक्षा 11"
+  },
+  "12": {
+   "en": "Class 12",
+   "bn": "দ্বাদশ শ্রেণি",
+   "hi": "कक्षा 12"
+  }
+ },
+ "subjects": {
+  "geography": {
+   "en": "Geography",
+   "bn": "ভূগোল",
+   "hi": "भूगोल"
+  }
+ },
+ "chapters": {
+  "map-scale": {
+   "en": "Map Scale",
+   "bn": "মানচিত্রের স্কেল",
+   "hi": "मानचित्र मापनी"
+  },
+  "latitude-longitude-time": {
+   "en": "Latitude, Longitude and Time",
+   "bn": "অক্ষাংশ, দ্রাঘিমাংশ ও সময়",
+   "hi": "अक्षांश, देशांतर और समय"
+  },
+  "contours-relief": {
+   "en": "Contours and Relief",
+   "bn": "সমোন্নতি রেখা ও ভূমিরূপ",
+   "hi": "समोच्च रेखाएँ और उच्चावच"
+  },
+  "population": {
+   "en": "Population",
+   "bn": "জনসংখ্যা",
+   "hi": "जनसंख्या"
+  },
+  "data-processing": {
+   "en": "Data Processing",
+   "bn": "তথ্য প্রক্রিয়াকরণ",
+   "hi": "आँकड़ों का प्रक्रमण"
+  },
+  "graphical-representation": {
+   "en": "Graphical Representation of Data",
+   "bn": "তথ্যের লেখচিত্রে উপস্থাপন",
+   "hi": "आँकड़ों का आलेखी निरूपण"
+  },
+  "spatial-it": {
+   "en": "Spatial Information Technology",
+   "bn": "স্থানিক তথ্য প্রযুক্তি",
+   "hi": "स्थानिक सूचना प्रौद्योगिकी"
+  }
+ },
+ "topics": {
+  "rf": {
+   "en": "Representative Fraction",
+   "bn": "প্রতিভূ অনুপাত",
+   "hi": "निरूपक भिन्न"
+  },
+  "scale-types": {
+   "en": "Types of scale",
+   "bn": "স্কেলের প্রকার",
+   "hi": "मापनी के प्रकार"
+  },
+  "distance": {
+   "en": "Distance",
+   "bn": "দূরত্ব",
+   "hi": "दूरी"
+  },
+  "area": {
+   "en": "Area",
+   "bn": "ক্ষেত্রফল",
+   "hi": "क्षेत्रफल"
+  },
+  "coordinates": {
+   "en": "Coordinates",
+   "bn": "স্থানাঙ্ক",
+   "hi": "निर्देशांक"
+  },
+  "time": {
+   "en": "Time",
+   "bn": "সময়",
+   "hi": "समय"
+  },
+  "contours": {
+   "en": "Contours",
+   "bn": "সমোন্নতি রেখা",
+   "hi": "समोच्च रेखाएँ"
+  },
+  "profile": {
+   "en": "Cross-section",
+   "bn": "প্রস্থচ্ছেদ",
+   "hi": "पार्श्व चित्र"
+  },
+  "gradient": {
+   "en": "Gradient",
+   "bn": "ঢাল",
+   "hi": "प्रवणता"
+  },
+  "density": {
+   "en": "Density",
+   "bn": "ঘনত্ব",
+   "hi": "घनत्व"
+  },
+  "growth": {
+   "en": "Growth",
+   "bn": "বৃদ্ধি",
+   "hi": "वृद्धि"
+  },
+  "composition": {
+   "en": "Composition",
+   "bn": "গঠন",
+   "hi": "संघटन"
+  },
+  "central-tendency": {
+   "en": "Central tendency",
+   "bn": "কেন্দ্রীয় প্রবণতা",
+   "hi": "केंद्रीय प्रवृत्ति"
+  },
+  "dispersion": {
+   "en": "Dispersion",
+   "bn": "বিস্তৃতি",
+   "hi": "प्रकीर्णन"
+  },
+  "diagrams": {
+   "en": "Diagrams",
+   "bn": "চিত্র",
+   "hi": "आरेख"
+  },
+  "thematic-maps": {
+   "en": "Thematic maps",
+   "bn": "বিষয়ভিত্তিক মানচিত্র",
+   "hi": "विषयगत मानचित्र"
+  },
+  "gis-data": {
+   "en": "GIS data",
+   "bn": "GIS তথ্য",
+   "hi": "GIS आँकड़े"
+  },
+  "operations": {
+   "en": "GIS operations",
+   "bn": "GIS প্রক্রিয়া",
+   "hi": "GIS संक्रियाएँ"
+  }
+ }
+}

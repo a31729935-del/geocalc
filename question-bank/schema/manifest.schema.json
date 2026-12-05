@@ -1,0 +1,77 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "GeoCalc question bank manifest (generated)",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "bankVersion",
+  "files"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "const": 1
+  },
+  "bankVersion": {
+   "type": "string",
+   "maxLength": 80,
+   "pattern": "\\S"
+  },
+  "retired": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "files": {
+   "type": "array",
+   "maxItems": 200,
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "type",
+     "language",
+     "sha256"
+    ],
+    "properties": {
+     "path": {
+      "type": "string",
+      "pattern": "^[a-z]{2}/[a-z0-9-]+\\.json$"
+     },
+     "type": {
+      "enum": [
+       "mcq",
+       "viva",
+       "practical",
+       "numerical",
+       "explanations"
+      ]
+     },
+     "language": {
+      "enum": [
+       "en",
+       "bn",
+       "hi"
+      ]
+     },
+     "count": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    }
+   }
+  },
+  "taxonomy": {
+   "$ref": "#/$defs/taxonomy"
+  }
+ },
+ "$defs": {
+  "taxonomy": {
+   "type": "object"
+  }
+ }
+}

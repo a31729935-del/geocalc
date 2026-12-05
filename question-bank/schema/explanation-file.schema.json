@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "GeoCalc answer explanations file",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "type",
+  "language",
+  "explanations"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "const": 1
+  },
+  "type": {
+   "const": "explanations"
+  },
+  "language": {
+   "enum": [
+    "en",
+    "bn",
+    "hi"
+   ]
+  },
+  "explanations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "questionId",
+     "language",
+     "detail"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]{3,80}$"
+     },
+     "questionId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]{3,80}$"
+     },
+     "language": {
+      "enum": [
+       "en",
+       "bn",
+       "hi"
+      ]
+     },
+     "detail": {
+      "type": "string",
+      "maxLength": 4000,
+      "pattern": "\\S"
+     }
+    }
+   }
+  }
+ }
+}

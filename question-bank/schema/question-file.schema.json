@@ -1,0 +1,173 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "GeoCalc question file",
+ "description": "<lang>/mcq.json, viva.json, practical.json, numerical.json. correctAnswer is the 0-based option index (viva: model answer text). The app also checks that the index is inside options.",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "type",
+  "language",
+  "questions"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "const": 1
+  },
+  "type": {
+   "enum": [
+    "mcq",
+    "viva",
+    "practical",
+    "numerical"
+   ]
+  },
+  "language": {
+   "enum": [
+    "en",
+    "bn",
+    "hi"
+   ]
+  },
+  "questions": {
+   "type": "array",
+   "maxItems": 5000,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "class",
+     "subject",
+     "chapter",
+     "topic",
+     "difficulty",
+     "language",
+     "question",
+     "options",
+     "correctAnswer",
+     "explanation"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]{3,80}$"
+     },
+     "qid": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]{3,80}$"
+     },
+     "type": {
+      "enum": [
+       "mcq",
+       "viva",
+       "practical",
+       "numerical"
+      ]
+     },
+     "class": {
+      "type": "string",
+      "maxLength": 20,
+      "pattern": "\\S"
+     },
+     "subject": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,59}$"
+     },
+     "chapter": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,59}$"
+     },
+     "topic": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,59}$"
+     },
+     "difficulty": {
+      "enum": [
+       "easy",
+       "medium",
+       "hard"
+      ]
+     },
+     "language": {
+      "enum": [
+       "en",
+       "bn",
+       "hi"
+      ]
+     },
+     "question": {
+      "type": "string",
+      "maxLength": 1000,
+      "pattern": "\\S"
+     },
+     "options": {
+      "type": "array"
+     },
+     "correctAnswer": {},
+     "explanation": {
+      "type": "string",
+      "maxLength": 2000,
+      "pattern": "\\S"
+     },
+     "check": {
+      "type": "object",
+      "description": "Optional working for numerical questions; used by tests, ignored by the app.",
+      "required": [
+       "expression",
+       "value"
+      ],
+      "properties": {
+       "expression": {
+        "type": "string"
+       },
+       "value": {
+        "type": "number"
+       },
+       "unit": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "if": {
+     "properties": {
+      "type": {
+       "const": "viva"
+      }
+     }
+    },
+    "then": {
+     "properties": {
+      "options": {
+       "maxItems": 0
+      },
+      "correctAnswer": {
+       "type": "string",
+       "maxLength": 2000,
+       "pattern": "\\S"
+      }
+     }
+    },
+    "else": {
+     "properties": {
+      "options": {
+       "minItems": 2,
+       "maxItems": 6,
+       "uniqueItems": true,
+       "items": {
+        "type": "string",
+        "maxLength": 300,
+        "pattern": "\\S"
+       }
+      },
+      "correctAnswer": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 5
+      }
+     }
+    }
+   }
+  }
+ }
+}

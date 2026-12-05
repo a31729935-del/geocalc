@@ -1,0 +1,262 @@
+{
+ "schemaVersion": 1,
+ "bankVersion": "b817f619f540",
+ "retired": [],
+ "files": [
+  {
+   "path": "en/mcq.json",
+   "type": "mcq",
+   "language": "en",
+   "count": 19,
+   "sha256": "fed65f94c8654bf0da2f4c2495210c40cad64979cba54e938140c9e60d185a50"
+  },
+  {
+   "path": "en/viva.json",
+   "type": "viva",
+   "language": "en",
+   "count": 9,
+   "sha256": "b648f7c3e6716a933aa5a5c460f83a5ec4a18f84f10f4b1bf8cd664e692f03ef"
+  },
+  {
+   "path": "en/practical.json",
+   "type": "practical",
+   "language": "en",
+   "count": 9,
+   "sha256": "a31b1d4b9ab9ec27dd27b61d7854871caf0f33ab9d734b0680b242b782d9abff"
+  },
+  {
+   "path": "en/numerical.json",
+   "type": "numerical",
+   "language": "en",
+   "count": 16,
+   "sha256": "cd55e16637d0cf9f365849c9798e5c0a9f654bd69b6afe065689c56360fd1db7"
+  },
+  {
+   "path": "en/explanations.json",
+   "type": "explanations",
+   "language": "en",
+   "count": 53,
+   "sha256": "15e8de764274b83b6327b5cd1176695a53be3644343efdc0a32695c0dc6cba17"
+  },
+  {
+   "path": "bn/mcq.json",
+   "type": "mcq",
+   "language": "bn",
+   "count": 19,
+   "sha256": "bcb2b36ebb9596dc76bdea0338cbf882d9eddffb7541dbd50998029c843c78d1"
+  },
+  {
+   "path": "bn/viva.json",
+   "type": "viva",
+   "language": "bn",
+   "count": 9,
+   "sha256": "a66d948f8f8143b4b5977f193e2c699b6b8ed704cffce97afce9d67480e54678"
+  },
+  {
+   "path": "bn/practical.json",
+   "type": "practical",
+   "language": "bn",
+   "count": 9,
+   "sha256": "21623f13cdf95880ccdf99406c8bd0dfc552de5bb72b78b97312cc38ffbbd217"
+  },
+  {
+   "path": "bn/numerical.json",
+   "type": "numerical",
+   "language": "bn",
+   "count": 16,
+   "sha256": "dbd5e2afc2db3a2668ce79dc26a431117e81beb2bced2bf21c85659671fd7b85"
+  },
+  {
+   "path": "bn/explanations.json",
+   "type": "explanations",
+   "language": "bn",
+   "count": 53,
+   "sha256": "d37bb5aad0ec92457b7ba129bb072f872db04a550c22175feeaaa9164eb49613"
+  },
+  {
+   "path": "hi/mcq.json",
+   "type": "mcq",
+   "language": "hi",
+   "count": 19,
+   "sha256": "ce3778fe19f836b2bc7449fbe5854b9f0e0a49d276cedb4d66abd12013f95013"
+  },
+  {
+   "path": "hi/viva.json",
+   "type": "viva",
+   "language": "hi",
+   "count": 9,
+   "sha256": "6af5d58d146b45fa0b6eb8522bab9d0339111f38bbbf4b3552fdb6f8d398c96c"
+  },
+  {
+   "path": "hi/practical.json",
+   "type": "practical",
+   "language": "hi",
+   "count": 9,
+   "sha256": "4888dda1ebd19ab5ec8ffa09e2d131ca319ded9e7fe7156ada3a25af4c909fe4"
+  },
+  {
+   "path": "hi/numerical.json",
+   "type": "numerical",
+   "language": "hi",
+   "count": 16,
+   "sha256": "875f3a9cfb3f066c1df044a686a290ee1db22199134055f7705a262a18ef8f15"
+  },
+  {
+   "path": "hi/explanations.json",
+   "type": "explanations",
+   "language": "hi",
+   "count": 53,
+   "sha256": "02e95dda2efcc29d187665764c8626df55efcf3d08aedd6dd57938163db59da0"
+  }
+ ],
+ "taxonomy": {
+  "classes": {
+   "11": {
+    "en": "Class 11",
+    "bn": "একাদশ শ্রেণি",
+    "hi": "कक्षा 11"
+   },
+   "12": {
+    "en": "Class 12",
+    "bn": "দ্বাদশ শ্রেণি",
+    "hi": "कक्षा 12"
+   }
+  },
+  "subjects": {
+   "geography": {
+    "en": "Geography",
+    "bn": "ভূগোল",
+    "hi": "भूगोल"
+   }
+  },
+  "chapters": {
+   "map-scale": {
+    "en": "Map Scale",
+    "bn": "মানচিত্রের স্কেল",
+    "hi": "मानचित्र मापनी"
+   },
+   "latitude-longitude-time": {
+    "en": "Latitude, Longitude and Time",
+    "bn": "অক্ষাংশ, দ্রাঘিমাংশ ও সময়",
+    "hi": "अक्षांश, देशांतर और समय"
+   },
+   "contours-relief": {
+    "en": "Contours and Relief",
+    "bn": "সমোন্নতি রেখা ও ভূমিরূপ",
+    "hi": "समोच्च रेखाएँ और उच्चावच"
+   },
+   "population": {
+    "en": "Population",
+    "bn": "জনসংখ্যা",
+    "hi": "जनसंख्या"
+   },
+   "data-processing": {
+    "en": "Data Processing",
+    "bn": "তথ্য প্রক্রিয়াকরণ",
+    "hi": "आँकड़ों का प्रक्रमण"
+   },
+   "graphical-representation": {
+    "en": "Graphical Representation of Data",
+    "bn": "তথ্যের লেখচিত্রে উপস্থাপন",
+    "hi": "आँकड़ों का आलेखी निरूपण"
+   },
+   "spatial-it": {
+    "en": "Spatial Information Technology",
+    "bn": "স্থানিক তথ্য প্রযুক্তি",
+    "hi": "स्थानिक सूचना प्रौद्योगिकी"
+   }
+  },
+  "topics": {
+   "rf": {
+    "en": "Representative Fraction",
+    "bn": "প্রতিভূ অনুপাত",
+    "hi": "निरूपक भिन्न"
+   },
+   "scale-types": {
+    "en": "Types of scale",
+    "bn": "স্কেলের প্রকার",
+    "hi": "मापनी के प्रकार"
+   },
+   "distance": {
+    "en": "Distance",
+    "bn": "দূরত্ব",
+    "hi": "दूरी"
+   },
+   "area": {
+    "en": "Area",
+    "bn": "ক্ষেত্রফল",
+    "hi": "क्षेत्रफल"
+   },
+   "coordinates": {
+    "en": "Coordinates",
+    "bn": "স্থানাঙ্ক",
+    "hi": "निर्देशांक"
+   },
+   "time": {
+    "en": "Time",
+    "bn": "সময়",
+    "hi": "समय"
+   },
+   "contours": {
+    "en": "Contours",
+    "bn": "সমোন্নতি রেখা",
+    "hi": "समोच्च रेखाएँ"
+   },
+   "profile": {
+    "en": "Cross-section",
+    "bn": "প্রস্থচ্ছেদ",
+    "hi": "पार्श्व चित्र"
+   },
+   "gradient": {
+    "en": "Gradient",
+    "bn": "ঢাল",
+    "hi": "प्रवणता"
+   },
+   "density": {
+    "en": "Density",
+    "bn": "ঘনত্ব",
+    "hi": "घनत्व"
+   },
+   "growth": {
+    "en": "Growth",
+    "bn": "বৃদ্ধি",
+    "hi": "वृद्धि"
+   },
+   "composition": {
+    "en": "Composition",
+    "bn": "গঠন",
+    "hi": "संघटन"
+   },
+   "central-tendency": {
+    "en": "Central tendency",
+    "bn": "কেন্দ্রীয় প্রবণতা",
+    "hi": "केंद्रीय प्रवृत्ति"
+   },
+   "dispersion": {
+    "en": "Dispersion",
+    "bn": "বিস্তৃতি",
+    "hi": "प्रकीर्णन"
+   },
+   "diagrams": {
+    "en": "Diagrams",
+    "bn": "চিত্র",
+    "hi": "आरेख"
+   },
+   "thematic-maps": {
+    "en": "Thematic maps",
+    "bn": "বিষয়ভিত্তিক মানচিত্র",
+    "hi": "विषयगत मानचित्र"
+   },
+   "gis-data": {
+    "en": "GIS data",
+    "bn": "GIS তথ্য",
+    "hi": "GIS आँकड़े"
+   },
+   "operations": {
+    "en": "GIS operations",
+    "bn": "GIS প্রক্রিয়া",
+    "hi": "GIS संक्रियाएँ"
+   }
+  }
+ }
+}
