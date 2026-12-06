@@ -7,7 +7,7 @@
   'use strict';
   var GC = root.GC = root.GC || {};
   GC.QBankConfig = {
-    baseUrl: '',
+    baseUrl: 'https://raw.githubusercontent.com/a31729935-del/geocalc/main/question-bank/',
     checkIntervalHours: 12,   /* automatic update check at most this often */
     retryAfterMinutes: 5,     /* after a failure, wait before checking again automatically */
     timeoutMs: 12000,
